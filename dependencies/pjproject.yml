@@ -34,3 +34,6 @@ sources:
   - type: git
     url: https://github.com/savoirfairelinux/pjproject.git
     commit: 48a63353a378e88a169551e265f33eae59ebd26c
+  - type: patch
+    path: ../patches/pjproject-patches/0005-sdp-limits.patch
+    use-git: true

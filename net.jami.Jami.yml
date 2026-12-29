@@ -1,6 +1,4 @@
 app-id: net.jami.Jami
-base: io.qt.qtwebengine.BaseApp
-base-version: '6.12'
 runtime: org.kde.Platform
 runtime-version: '6.12'
 sdk: org.kde.Sdk
@@ -38,9 +36,6 @@ finish-args:
   - --talk-name=com.canonical.Unity
   - --talk-name=org.freedesktop.Notifications
   - --talk-name=org.freedesktop.ScreenSaver
-  # Qt environment variables
-  - --env=QML_IMPORT_PATH=/app/qml
-  - --env=QTWEBENGINEPROCESS_PATH=/app/bin/QtWebEngineProcess
 
 cleanup:
   - "*.a"
@@ -60,9 +55,6 @@ cleanup:
   - /bin/tv_ctrlpt
   - /man
   - /share/QWindowKit
-
-cleanup-commands:
-  - /app/cleanup-BaseApp.sh
 
 modules:
   - name: jami-client-qt
@@ -84,7 +76,7 @@ modules:
     sources:
       - type: git
         url: https://git.jami.net/savoirfairelinux/jami-client-qt
-        commit: 80b0615757e959ba716375d4316289fda71f1b08
+        commit: 0f13b8a0200ebc667e90516537f735881802cb6c
       - type: patch
         path: patches/jami-client-qt-patches/jami-daemon_replace-static.patch
       - type: patch

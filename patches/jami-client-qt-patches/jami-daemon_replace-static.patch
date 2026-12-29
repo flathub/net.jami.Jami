@@ -1,5 +1,5 @@
 diff --git a/daemon/CMakeLists.txt b/daemon/CMakeLists.txt
-index 1e4e04454..9f33db490 100644
+index cea094293..b97fc9629 100644
 --- a/daemon/CMakeLists.txt
 +++ b/daemon/CMakeLists.txt
 @@ -283,6 +283,7 @@ if(NOT MSVC)
@@ -18,7 +18,7 @@ index 1e4e04454..9f33db490 100644
  )
  if (JAMI_VIDEO)
      target_compile_definitions(${PROJECT_NAME} PRIVATE ENABLE_VIDEO)
-@@ -692,7 +694,7 @@ if(NOT MSVC)
+@@ -685,7 +687,7 @@ if(NOT MSVC)
          target_link_libraries(${PROJECT_NAME} PRIVATE PkgConfig::udev)
          if (pulseaudio_FOUND)
              target_compile_definitions(${PROJECT_NAME} PRIVATE HAVE_PULSE)

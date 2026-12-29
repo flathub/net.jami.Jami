@@ -14,6 +14,6 @@ config-opts:
 sources:
   - type: git
     url: https://git.jami.net/savoirfairelinux/dhtnet.git
-    commit: 01333a9db660309a8a8a71c589a66782d8bde125
+    commit: 1f1e277ef4af292d660e5c2e45be8ce5a9f3ef49
 
     disable-submodules: true
