@@ -76,7 +76,7 @@ modules:
     sources:
       - type: git
         url: https://git.jami.net/savoirfairelinux/jami-client-qt
-        commit: 0f13b8a0200ebc667e90516537f735881802cb6c
+        commit: deb3bf8aa9dc29f14d6febf25d36ef5cf429fd90
       - type: patch
         path: patches/jami-client-qt-patches/jami-daemon_replace-static.patch
       - type: patch
