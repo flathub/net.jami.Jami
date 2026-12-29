@@ -15,5 +15,5 @@ config-opts:
   - -DOPENDHT_TOOLS=Off
 sources:
   - type: archive
-    url: https://github.com/savoirfairelinux/opendht/archive/v4.4.0.tar.gz
-    sha512: cb17f33e3c95a64a55471f6e0578bc463eb18e78e7219506552b73a2c332f139f58f17d31799eb60dfb53d61577ec5295d8563db2d4256a222499b0edd8d94c0
+    url: https://github.com/savoirfairelinux/opendht/archive/v4.5.0-rc.5.tar.gz
+    sha512: 536ba40d8d187072eb29808f5a028b0b18e7956c98400ebaeb015f10615cedb058e18b661c662f6f4fcf236e74dd400d17534ef22edd5fc1dc0049575e96c6a3
