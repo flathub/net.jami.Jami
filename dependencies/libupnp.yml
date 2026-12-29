@@ -36,4 +36,6 @@ sources:
     url: https://github.com/pupnp/pupnp/archive/refs/tags/release-1.14.25.tar.gz
     sha256: 30efaabf25b753f2c5baa3a6242869ffb81f47b9898004cac22a0f39057a36ac
   - type: patch
+    path: ../patches/libupnp-patches/poll.patch
+  - type: patch
     path: ../patches/libupnp-patches/force-mx-value.patch
